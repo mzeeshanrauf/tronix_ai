@@ -1,0 +1,1 @@
+recursive-include tronix_ai *.json *.js *.css *.html *.txt *.md

@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ai_provider",
+  "section_groq", "groq_api_key", "groq_model",
+  "section_claude", "claude_api_key", "claude_model",
+  "section_general", "max_tokens",
+  "section_features", "enable_chat", "enable_analytics", "enable_search"
+ ],
+ "fields": [
+  {
+   "fieldname": "ai_provider",
+   "fieldtype": "Select",
+   "label": "AI Provider",
+   "options": "Groq (Free)\nClaude (Anthropic)",
+   "default": "Groq (Free)",
+   "reqd": 1,
+   "description": "Choose which AI provider to use. Switch anytime."
+  },
+  {
+   "fieldname": "section_groq",
+   "fieldtype": "Section Break",
+   "label": "Groq Settings (Free)"
+  },
+  {
+   "fieldname": "groq_api_key",
+   "fieldtype": "Password",
+   "label": "Groq API Key",
+   "description": "Free key from https://console.groq.com"
+  },
+  {
+   "fieldname": "groq_model",
+   "fieldtype": "Select",
+   "label": "Groq Model",
+   "options": "llama-3.3-70b-versatile\nllama-3.1-8b-instant",
+   "default": "llama-3.3-70b-versatile"
+  },
+  {
+   "fieldname": "section_claude",
+   "fieldtype": "Section Break",
+   "label": "Claude Settings (Anthropic)"
+  },
+  {
+   "fieldname": "claude_api_key",
+   "fieldtype": "Password",
+   "label": "Anthropic API Key",
+   "description": "Key from https://console.anthropic.com"
+  },
+  {
+   "fieldname": "claude_model",
+   "fieldtype": "Select",
+   "label": "Claude Model",
+   "options": "claude-haiku-4-5-20251001\nclaude-sonnet-4-20250514",
+   "default": "claude-haiku-4-5-20251001"
+  },
+  {
+   "fieldname": "section_general",
+   "fieldtype": "Section Break",
+   "label": "General Settings"
+  },
+  {
+   "fieldname": "max_tokens",
+   "fieldtype": "Int",
+   "label": "Max Response Tokens",
+   "default": "2000"
+  },
+  {
+   "fieldname": "section_features",
+   "fieldtype": "Section Break",
+   "label": "Feature Toggles"
+  },
+  {
+   "fieldname": "enable_chat",
+   "fieldtype": "Check",
+   "label": "Enable AI Chat",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_analytics",
+   "fieldtype": "Check",
+   "label": "Enable Data Analytics",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_search",
+   "fieldtype": "Check",
+   "label": "Enable Smart Search",
+   "default": "1"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tronix AI",
+ "name": "Tronix AI Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {"email": 1, "print": 1, "read": 1, "role": "System Manager", "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

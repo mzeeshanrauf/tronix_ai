@@ -1,0 +1,13 @@
+{
+ "creation": "2024-01-01 00:00:00",
+ "doctype": "Page",
+ "module": "Tronix AI",
+ "name": "tronix-ai",
+ "page_name": "tronix-ai",
+ "roles": [
+  {"role": "AI User"},
+  {"role": "System Manager"}
+ ],
+ "standard": "Yes",
+ "title": "Tronix AI"
+}
